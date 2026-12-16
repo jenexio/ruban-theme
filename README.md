@@ -1,40 +1,91 @@
-# Ruban
+<h1 align="center">Ruban</h1>
 
-Butter cream, ink navy and a violet ribbon: each slide's title runs behind it in giant letters, pictures slide in on rounded panels, products stack as the page scrolls, zigzag edges. For food, cafés, kids, toys and fun brands.
+<p align="center"><em>Butter cream, ink navy and a violet ribbon: each slide's title runs behind it in giant letters, pictures slide in on rounded panels, products stack as the page scrolls, zigzag edges. For food, cafés, kids, toys and fun brands.</em></p>
 
-![Ruban on a computer](.github/screens/desktop.png)
+<p align="center">
+  <a href="https://github.com/jenexio/ruban-theme/releases/latest/download/ruban-theme-1.1.0.zip"><img alt="Download" src="https://img.shields.io/badge/download-ruban--theme--1.1.0.zip-6b3df0?style=flat-square"></a>
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-1b1b3a?style=flat-square">
+  <img alt="Languages" src="https://img.shields.io/badge/languages-FR%20%C2%B7%20EN%20%C2%B7%20AR-1b1b3a?style=flat-square">
+  <img alt="Licence" src="https://img.shields.io/badge/licence-MIT-1b1b3a?style=flat-square">
+</p>
 
-| Phone | Arabic |
+![Ruban: home page on a computer](.github/screens/desktop.png)
+
+| Phone | Arabic | Product page |
+|:---:|:---:|:---:|
+| <img src=".github/screens/phone.png" width="250" alt="Ruban on a phone"> | <img src=".github/screens/arabic.png" width="250" alt="Ruban in Arabic on a phone"> | <img src=".github/screens/product.png" width="380" alt="Ruban: product page"> |
+
+A theme for [Jenexio](https://jenexio.com) stores, written in Liquid. It works without theme JavaScript:
+sliders, menus, gallery, zoom and cart run on the platform's built-in behaviour.
+
+## At a glance
+
+| | |
 |---|---|
-| <img src=".github/screens/phone.png" width="300" alt="Ruban on a phone"> | <img src=".github/screens/arabic.png" width="520" alt="Ruban in Arabic"> |
+| **Made for** | Food, cafés, sweets, kids, toys and playful brands. |
+| **Colours** | <img alt="background #fffaf0" title="background #fffaf0" src="https://img.shields.io/badge/background-%23fffaf0-fffaf0?style=flat-square"> <img alt="surface #f1ebff" title="surface #f1ebff" src="https://img.shields.io/badge/surface-%23f1ebff-f1ebff?style=flat-square"> <img alt="text #1b1b3a" title="text #1b1b3a" src="https://img.shields.io/badge/text-%231b1b3a-1b1b3a?style=flat-square"> <img alt="accent #6b3df0" title="accent #6b3df0" src="https://img.shields.io/badge/accent-%236b3df0-6b3df0?style=flat-square"> |
+| **Fonts** | Jost and DM Sans · Arabic: Alexandria and Almarai |
+| **Corners** | 8 px |
+| **Product page** | Words first: the words come first and the gallery sits beside them |
 
-A theme for [Jenexio](https://jenexio.com) stores, written in Liquid.
+## Home page
 
-**Made for:** food, cafés, sweets, kids, toys and playful brands.
-**Fonts:** Jost and DM Sans (Arabic: Alexandria and Almarai)
+In this order; each one can be moved, hidden or removed in « Personnaliser »:
 
-## What is inside
+| Section | What it does |
+|---|---|
+| **Ribbon slider** | The slide's title runs behind in giant outlined letters; the picture slides in on a rounded panel. |
+| **Stacking cards** | Product cards in alternating colours that stack on top of each other as the page scrolls. |
+| **Running words** | A band of words that runs across the page. |
+| **Products** | A grid or a row of products from a category, the newest or the ones on sale. |
+| **Reviews** | Customer reviews (Marketing → Testimonials); hidden while there are none. |
+| **Newsletter** | E-mail sign-up, checked in the browser and on the server. |
 
-- Its own slider, fed by the store's slides (Marketing → Slides) and topped up with its newest products. Pictures are always shown whole.
-- Home page: slider with a giant running title, products stacking on scroll, running words, products, reviews, newsletter.
-- Product page with gallery and zoom, option swatches, quantity, « Buy now » and « Order on WhatsApp ».
-- Category, search, cart, about, contact and « page not found » pages.
-- Contact and newsletter forms checked in the browser before sending and again on the server; each field shows its own message.
-- French, English and Arabic, with the layout mirrored for Arabic.
-- Every colour, font, corner and card style can be changed in « Personnaliser ».
-- Works without theme JavaScript: sliders, menus, gallery and cart use the platform's built-in behaviour.
+The slider takes the store's slides (Marketing → Slides). When there are fewer slides than its setting
+« Fill up to this many slides with the newest products », it adds the newest products, so it is never empty. Product pictures are always shown whole, never cut by a shape.
+
+## Every other page
+
+- **Product:** the words come first and the gallery sits beside them; gallery with zoom, option swatches, price per option, quantity, « Buy now » and « Order on WhatsApp ».
+- **Category, search and cart:** product grid, result count, quantities and totals worked out by the server.
+- **About, contact and « page not found ».**
+- **Forms:** contact and newsletter are checked in the browser before sending and again on the server; each field shows its own message.
+- **Languages:** French, English and Arabic, the whole layout mirrored for Arabic.
 
 ## Install
 
-1. Download `ruban-theme-1.0.0.zip` from the [latest release](../../releases/latest).
+1. Download [`ruban-theme-1.1.0.zip`](https://github.com/jenexio/ruban-theme/releases/latest/download/ruban-theme-1.1.0.zip).
 2. In Jenexio: **Online store → Themes → Add a theme → Import a zip**.
-3. Open **Personnaliser** to set your colours and sections, then **Publish**.
+3. Open **Personnaliser** to set the colours, fonts and sections, then **Publish**.
 
 ## Change the code
 
-The files at the root of this repository are the theme. Edit them, zip the folders
-(`assets`, `blocks`, `config`, `layout`, `locales`, `sections`, `snippets`, `templates`)
-and import the zip again, or edit in Jenexio's code editor.
+The files at the root of this repository are the theme:
+
+```
+assets/      base.css (shared by the Jenexio themes) and theme.css (Ruban's own look)
+config/      settings and their default values
+layout/      the page frame
+locales/     words in French, English and Arabic
+sections/    one file per section; Ruban's own ones start with « ruban- »
+snippets/    small parts used by the sections
+templates/   which sections each page shows
+```
+
+Edit them in Jenexio's code editor, or here, then zip these folders and import the zip again.
+
+## Changes
+
+**1.1.0**
+
+- Its own product page layout.
+- Product pictures shown whole everywhere (cards, product page, cart).
+- Arabic on phones: the page no longer gets wider than the screen.
+- Clearer README with every section explained.
+
+**1.0.0**
+
+- First version.
 
 ## Licence
 

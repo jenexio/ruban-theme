@@ -94,3 +94,9 @@ textarea.input { border-radius: calc(var(--radius) * 2); }
   .rb__panel, .rb__title, .rb__body, .rb__cta { opacity: 1 !important; transform: none !important; }
   .rb__sticker { transform: rotate(12deg) !important; }
 }
+
+/* Product page: words first in a violet ribbon card, thumbnails beside the picture. */
+.product[data-layout="reverse"] .product__info { background: var(--c-surface); border-radius: 1.75rem; padding: clamp(1.5rem, 1rem + 2vw, 2.75rem); }
+.product[data-layout="reverse"] .product__promises { background: var(--c-bg); border-radius: 1rem; }
+.product__main { border-radius: 1.75rem; }
+.product .price__now { display: inline-block; background: var(--c-accent); color: var(--c-on-accent); padding: .15em .7em; border-radius: 999px; }
