@@ -1,0 +1,31 @@
+{
+  "current": {
+    "color_background": "#fffaf0",
+    "color_surface": "#f1ebff",
+    "color_text": "#1b1b3a",
+    "color_muted": "#5d5d7a",
+    "color_border": "#e7e1f2",
+    "color_accent": "#6b3df0",
+    "color_on_accent": "#ffffff",
+    "color_sale": "#e0434b",
+    "color_dark": "#1b1b3a",
+    "color_on_dark": "#fffaf0",
+    "heading_font": "jost",
+    "body_font": "dm_sans",
+    "arabic_heading_font": "alexandria",
+    "arabic_body_font": "almarai",
+    "heading_weight": 600,
+    "heading_scale": 100,
+    "heading_tracking": 0,
+    "heading_case": "none",
+    "radius": 8,
+    "button_radius": 999,
+    "button_style": "solid",
+    "page_width": 1440,
+    "card_style": "plain",
+    "card_ratio": "1 / 1",
+    "card_hover": true,
+    "quick_buy": false,
+    "cart_icon": "bag"
+  }
+}

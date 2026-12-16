@@ -1,0 +1,70 @@
+{%- comment -%}
+  Products that stack while the page scrolls: each product is a wide card that sticks near the top
+  and the next one slides over it (CSS position: sticky, no script). Cards take turns of colour.
+  The picture is shown whole on the card's side, the words and price on the other.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign source = s.collection | default: collections['all']
+  assign products = source.products
+  if s.pick == 'sale'
+    assign products = products | where: 'compare_at_price'
+    assign key = 'featured.sale_title'
+  elsif s.pick == 'more'
+    assign products = products | reverse
+    assign key = 'featured.more_title'
+  else
+    assign key = 'featured.title'
+  endif
+  assign products = products | where: 'featured_image' | slice: 0, s.limit
+  assign title = s.title
+  if title == blank
+    assign title = key | t
+  endif
+-%}
+{%- if products.size > 0 or request.design_mode -%}
+<section class="rs">
+  <div class="page-width">
+    <h2 class="rs__title">{{ title }}</h2>
+    <ul class="rs__stack" role="list">
+      {%- for product in products -%}
+        <li class="rs__item" style="--k: {{ forloop.index0 }};">
+          <a class="rs__card" href="{{ product.url }}">
+            <span class="rs__pic"><img src="{{ product.featured_image | image_url }}" alt="" loading="lazy"></span>
+            <span class="rs__words">
+              <span class="rs__no">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+              <span class="rs__name">{{ product.title }}</span>
+              {%- assign d = product.description | strip_html | truncatewords: 18 -%}
+              {%- if d != blank -%}<span class="rs__text">{{ d }}</span>{%- endif -%}
+              {% render 'price', product: product %}
+              <span class="rs__go">{{ 'product.view' | t }}{% render 'icon', name: 'arrow-right', size: 16 %}</span>
+            </span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "t:sections.ruban_stack.name",
+  "class": "section-rs",
+  "jx_category": "products",
+  "settings": [
+    { "type": "text", "id": "title", "label": "t:general.title" },
+    { "type": "collection", "id": "collection", "label": "t:sections.featured.collection" },
+    {
+      "type": "select", "id": "pick", "label": "t:sections.featured.pick", "default": "new",
+      "options": [
+        { "value": "new", "label": "t:sections.featured.pick_new" },
+        { "value": "sale", "label": "t:sections.featured.pick_sale" },
+        { "value": "more", "label": "t:sections.featured.pick_more" }
+      ]
+    },
+    { "type": "range", "id": "limit", "label": "t:sections.featured.limit", "min": 2, "max": 6, "step": 1, "default": 4 }
+  ],
+  "presets": [{ "name": "t:sections.ruban_stack.name" }]
+}
+{% endschema %}
