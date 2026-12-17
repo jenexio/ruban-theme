@@ -4,8 +4,7 @@
       "type": "ruban-hero",
       "settings": {
         "speed": 6,
-        "autoplay": true,
-        "zigzag": true
+        "autoplay": true
       }
     },
     "stack": {

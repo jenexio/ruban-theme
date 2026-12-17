@@ -1,7 +1,7 @@
 {%- comment -%}
   Ruban's slider. Behind each slide its title runs across the page in very large outlined
   letters, like a ribbon. The picture stands on a rounded panel and slides in from the side with
-  a lean that straightens; the words follow. A zigzag edge closes the band. Pictures are shown
+  a lean that straightens; the words follow. Pictures are shown
   whole. Slides are the store's own (Marketing → Sliders) topped up with the newest products;
   without the platform script the first slide stays.
 {%- endcomment -%}
@@ -69,7 +69,6 @@
     {%- endif -%}
   </div>
   {%- endif -%}
-  {%- if s.zigzag -%}<span class="rb__zig" aria-hidden="true"></span>{%- endif -%}
 </section>
 
 {% schema %}
@@ -83,8 +82,7 @@
     { "type": "text", "id": "button_label", "label": "t:sections.slideshow.button_label" },
     { "type": "checkbox", "id": "autoplay", "label": "t:sections.slideshow.autoplay", "default": true },
     { "type": "range", "id": "speed", "label": "t:sections.slideshow.speed", "min": 3, "max": 12, "step": 1, "unit": "s", "default": 6 },
-    { "type": "range", "id": "fill", "label": "t:sections.dune_hero.fill", "min": 0, "max": 6, "step": 1, "default": 4 },
-    { "type": "checkbox", "id": "zigzag", "label": "t:sections.edge.zigzag", "default": true }
+    { "type": "range", "id": "fill", "label": "t:sections.dune_hero.fill", "min": 0, "max": 6, "step": 1, "default": 4 }
   ],
   "presets": [{ "name": "t:sections.ruban_hero.name" }]
 }

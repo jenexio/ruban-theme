@@ -1,10 +1,10 @@
 <h1 align="center">Ruban</h1>
 
-<p align="center"><em>Butter cream, ink navy and a violet ribbon: each slide's title runs behind it in giant letters, pictures slide in on rounded panels, products stack as the page scrolls, zigzag edges. For food, cafés, kids, toys and fun brands.</em></p>
+<p align="center"><em>Butter cream, ink navy and a violet ribbon: each slide's title runs behind it in giant letters, pictures slide in on rounded panels, products stack as the page scrolls. For food, cafés, kids, toys and fun brands.</em></p>
 
 <p align="center">
-  <a href="https://github.com/jenexio/ruban-theme/releases/latest/download/ruban-theme-1.1.0.zip"><img alt="Download" src="https://img.shields.io/badge/download-ruban--theme--1.1.0.zip-6b3df0?style=flat-square"></a>
-  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-1b1b3a?style=flat-square">
+  <a href="https://github.com/jenexio/ruban-theme/releases/latest/download/ruban-theme-1.2.0.zip"><img alt="Download" src="https://img.shields.io/badge/download-ruban--theme--1.2.0.zip-6b3df0?style=flat-square"></a>
+  <img alt="Version" src="https://img.shields.io/badge/version-1.2.0-1b1b3a?style=flat-square">
   <img alt="Languages" src="https://img.shields.io/badge/languages-FR%20%C2%B7%20EN%20%C2%B7%20AR-1b1b3a?style=flat-square">
   <img alt="Licence" src="https://img.shields.io/badge/licence-MIT-1b1b3a?style=flat-square">
 </p>
@@ -54,7 +54,7 @@ The slider takes the store's slides (Marketing → Slides). When there are fewer
 
 ## Install
 
-1. Download [`ruban-theme-1.1.0.zip`](https://github.com/jenexio/ruban-theme/releases/latest/download/ruban-theme-1.1.0.zip).
+1. Download [`ruban-theme-1.2.0.zip`](https://github.com/jenexio/ruban-theme/releases/latest/download/ruban-theme-1.2.0.zip).
 2. In Jenexio: **Online store → Themes → Add a theme → Import a zip**.
 3. Open **Personnaliser** to set the colours, fonts and sections, then **Publish**.
 
@@ -75,6 +75,15 @@ templates/   which sections each page shows
 Edit them in Jenexio's code editor, or here, then zip these folders and import the zip again.
 
 ## Changes
+
+**1.2.0**
+
+- The zigzag edges are gone: bands meet on straight edges.
+- Small corners on menu, fields, buttons and price.
+- On phones the title starts under the picture panel and the price sticker is easy to read.
+- Pictures in this README come from a demo store with products of the theme's own trade.
+- Arabic: sale badges read « -20% », words are never pulled apart by letter spacing, and English titles keep their word order.
+- The « In stock » green stays readable on dark and light colours.
 
 **1.1.0**
 
